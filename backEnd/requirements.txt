@@ -1,0 +1,19 @@
+# Python 3.12. Versions are the ones the backend was built and tested with.
+fastapi==0.168.2
+uvicorn==0.58.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-multipart==0.0.36
+numpy==2.5.5
+scipy==1.18.1
+# contrib build: includes the CSRT tracker used by experiments/exp2_3 (the pipeline itself only needs core OpenCV)
+opencv-contrib-python==5.1.0.95
+mediapipe==1.4.0
+matplotlib==3.11.2
+# PyTorch: the CPU wheel is installed by default. For CUDA on an RTX 3050, install the CUDA wheel instead
+# (see README.md, "GPU"). The backend falls back to CPU automatically.
+torch==2.16.0
+
+# tests
+pytest==9.2.0
+httpx==0.29.0

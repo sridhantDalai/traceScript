@@ -1,0 +1,296 @@
+{
+  "charset": "abcdeghlmnopqrsuvwyz",
+  "n_features": 7,
+  "feature_names": [
+    "dx",
+    "dy",
+    "cos_dir",
+    "sin_dir",
+    "turn",
+    "pen",
+    "log_speed"
+  ],
+  "arc_step": 0.08,
+  "hparams": {
+    "hidden": 128,
+    "layers": 2,
+    "conv_channels": 64,
+    "dropout": 0.2,
+    "subsample": 2
+  },
+  "parameters": 622421,
+  "training": {
+    "dataset": "UCI Character Trajectories (Williams 2008), CC BY 4.0 \u2014 2858 samples, 20 lowercase letters, 1 writer, WACOM tablet 200 Hz",
+    "synthesis": "random letter strings (2\u20137 chars) composed from training-split character samples with pen-up transits; 30 Hz resampling, pen state hidden 60% of the time, position noise \u03c3\u2208[0,0.08] x-height, random slant/rotation/scale",
+    "split": "stratified by character sample 70/15/15; test words use only held-out samples",
+    "epochs": 20,
+    "words_per_epoch": 4000,
+    "device": "cpu",
+    "train_seconds": 1970.2,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 25.4606,
+        "val_cer_greedy": 1.0
+      },
+      {
+        "epoch": 2,
+        "train_loss": 3.4108,
+        "val_cer_greedy": 1.0
+      },
+      {
+        "epoch": 3,
+        "train_loss": 3.3201,
+        "val_cer_greedy": 1.0
+      },
+      {
+        "epoch": 4,
+        "train_loss": 2.2025,
+        "val_cer_greedy": 0.445
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.5734,
+        "val_cer_greedy": 0.0589
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.2205,
+        "val_cer_greedy": 0.0339
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.1762,
+        "val_cer_greedy": 0.0267
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.1496,
+        "val_cer_greedy": 0.0372
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.1211,
+        "val_cer_greedy": 0.0283
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.0991,
+        "val_cer_greedy": 0.0361
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.0973,
+        "val_cer_greedy": 0.0178
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.0909,
+        "val_cer_greedy": 0.0217
+      },
+      {
+        "epoch": 13,
+        "train_loss": 0.0692,
+        "val_cer_greedy": 0.02
+      },
+      {
+        "epoch": 14,
+        "train_loss": 0.0628,
+        "val_cer_greedy": 0.0256
+      },
+      {
+        "epoch": 15,
+        "train_loss": 0.0518,
+        "val_cer_greedy": 0.0228
+      },
+      {
+        "epoch": 16,
+        "train_loss": 0.0489,
+        "val_cer_greedy": 0.0194
+      },
+      {
+        "epoch": 17,
+        "train_loss": 0.0456,
+        "val_cer_greedy": 0.0211
+      },
+      {
+        "epoch": 18,
+        "train_loss": 0.0373,
+        "val_cer_greedy": 0.0211
+      },
+      {
+        "epoch": 19,
+        "train_loss": 0.0357,
+        "val_cer_greedy": 0.02
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.0344,
+        "val_cer_greedy": 0.0217
+      }
+    ],
+    "domain_note": "trained on synthetic words from one writer's tablet pen-tip data (20 lowercase letters only); accuracy on camera-derived trajectories has not been measured"
+  },
+  "metrics": {
+    "test_random_strings_noise0.03": {
+      "n": 600,
+      "greedy": {
+        "cer": 0.0154,
+        "word_accuracy": 0.9333,
+        "wer": 0.0667
+      },
+      "beam": {
+        "cer": 0.0154,
+        "word_accuracy": 0.9333,
+        "wer": 0.0667
+      },
+      "examples": [
+        {
+          "ref": "vl",
+          "beam": "vl"
+        },
+        {
+          "ref": "vslas",
+          "beam": "vslas"
+        },
+        {
+          "ref": "obmwgh",
+          "beam": "obmwgh"
+        },
+        {
+          "ref": "qbyhg",
+          "beam": "qbyhg"
+        },
+        {
+          "ref": "rursaeq",
+          "beam": "rursaeq"
+        },
+        {
+          "ref": "acddlny",
+          "beam": "acddlny"
+        },
+        {
+          "ref": "bul",
+          "beam": "bul"
+        },
+        {
+          "ref": "sep",
+          "beam": "sep"
+        },
+        {
+          "ref": "wszvasu",
+          "beam": "wszvasu"
+        },
+        {
+          "ref": "vcqaq",
+          "beam": "vcqaq"
+        },
+        {
+          "ref": "qnpq",
+          "beam": "qnpq"
+        },
+        {
+          "ref": "mmupqby",
+          "beam": "mmupqby"
+        }
+      ]
+    },
+    "test_real_words_noise0.03": {
+      "n": 202,
+      "greedy": {
+        "cer": 0.0107,
+        "word_accuracy": 0.9604,
+        "wer": 0.0396
+      },
+      "beam": {
+        "cer": 0.0093,
+        "word_accuracy": 0.9653,
+        "wer": 0.0347
+      },
+      "examples": [
+        {
+          "ref": "a",
+          "beam": "a"
+        },
+        {
+          "ref": "a",
+          "beam": "a"
+        },
+        {
+          "ref": "an",
+          "beam": "an"
+        },
+        {
+          "ref": "an",
+          "beam": "an"
+        },
+        {
+          "ref": "and",
+          "beam": "and"
+        },
+        {
+          "ref": "and",
+          "beam": "and"
+        },
+        {
+          "ref": "apple",
+          "beam": "apple"
+        },
+        {
+          "ref": "apple",
+          "beam": "apple"
+        },
+        {
+          "ref": "are",
+          "beam": "are"
+        },
+        {
+          "ref": "are",
+          "beam": "are"
+        },
+        {
+          "ref": "as",
+          "beam": "as"
+        },
+        {
+          "ref": "as",
+          "beam": "as"
+        }
+      ],
+      "lexicon_top1_accuracy": 0.995,
+      "lexicon_size": 101
+    },
+    "noise_sweep_random_strings": {
+      "0.0": {
+        "cer": 0.0082,
+        "word_accuracy": 0.9633,
+        "wer": 0.0367
+      },
+      "0.03": {
+        "cer": 0.0248,
+        "word_accuracy": 0.8967,
+        "wer": 0.1033
+      },
+      "0.06": {
+        "cer": 0.0331,
+        "word_accuracy": 0.8633,
+        "wer": 0.1367
+      },
+      "0.1": {
+        "cer": 0.109,
+        "word_accuracy": 0.6167,
+        "wer": 0.3833
+      },
+      "0.15": {
+        "cer": 0.3361,
+        "word_accuracy": 0.22,
+        "wer": 0.78
+      },
+      "0.25": {
+        "cer": 0.7519,
+        "word_accuracy": 0.0067,
+        "wer": 0.9933
+      }
+    }
+  }
+}

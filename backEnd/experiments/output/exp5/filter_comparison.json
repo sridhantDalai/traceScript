@@ -1,0 +1,74 @@
+[
+  {
+    "filter": "raw",
+    "gt_median_err_px": 6.83,
+    "gt_mean_err_px": 6.85,
+    "gt_max_err_px": 14.78,
+    "jitter_px": 5.659,
+    "lag_frames_x": 0,
+    "lag_frames_y": 0
+  },
+  {
+    "filter": "moving_average_5",
+    "gt_median_err_px": 5.24,
+    "gt_mean_err_px": 5.5,
+    "gt_max_err_px": 11.4,
+    "jitter_px": 1.305,
+    "lag_frames_x": -1,
+    "lag_frames_y": 0
+  },
+  {
+    "filter": "one_euro(min_cutoff=1.5,beta=0.02)",
+    "gt_median_err_px": 5.83,
+    "gt_mean_err_px": 5.77,
+    "gt_max_err_px": 13.03,
+    "jitter_px": 1.633,
+    "lag_frames_x": 0,
+    "lag_frames_y": 0
+  },
+  {
+    "filter": "one_euro(min_cutoff=3,beta=0.05)",
+    "gt_median_err_px": 4.91,
+    "gt_mean_err_px": 5.68,
+    "gt_max_err_px": 12.67,
+    "jitter_px": 2.462,
+    "lag_frames_x": 0,
+    "lag_frames_y": 0
+  },
+  {
+    "filter": "savgol(130ms,p2)",
+    "gt_median_err_px": 5.75,
+    "gt_mean_err_px": 5.8,
+    "gt_max_err_px": 10.7,
+    "jitter_px": 3.176,
+    "lag_frames_x": 0,
+    "lag_frames_y": 0
+  },
+  {
+    "filter": "savgol(230ms,p2)",
+    "gt_median_err_px": 4.86,
+    "gt_mean_err_px": 5.64,
+    "gt_max_err_px": 11.2,
+    "jitter_px": 2.099,
+    "lag_frames_x": 0,
+    "lag_frames_y": 0
+  },
+  {
+    "filter": "savgol(330ms,p2)",
+    "gt_median_err_px": 5.54,
+    "gt_mean_err_px": 5.88,
+    "gt_max_err_px": 11.95,
+    "jitter_px": 1.186,
+    "lag_frames_x": 1,
+    "lag_frames_y": 0
+  },
+  {
+    "filter": "kalman_cv_rts",
+    "gt_median_err_px": 4.94,
+    "gt_mean_err_px": 5.46,
+    "gt_max_err_px": 10.64,
+    "jitter_px": 1.5,
+    "lag_frames_x": 0,
+    "lag_frames_y": 0
+  }
+]

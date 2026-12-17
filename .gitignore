@@ -1,0 +1,26 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Node / frontend dependencies & build outputs
+node_modules/
+frontEnd/dist/
+frontEnd/.vite/
+*.local
+
+# Environment overrides (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Runtime backend outputs (uploads, analysis jobs, logs)
+backEnd/outputs/
+
+# OS artifacts
+.DS_Store
+Thumbs.db

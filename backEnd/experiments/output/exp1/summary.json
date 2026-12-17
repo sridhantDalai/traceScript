@@ -1,0 +1,21 @@
+{
+  "fps_reported": 30.430901566177067,
+  "frame_count_reported": 300,
+  "width": 848,
+  "height": 478,
+  "fourcc": "h264",
+  "frames_decoded": 300,
+  "duration_ms": 9858.394648829433,
+  "fps_measured": 30.430918084175243,
+  "dt_ms_min": 32.766666666666424,
+  "dt_ms_max": 32.96666666666715,
+  "luma_mean": 130.84917344280413,
+  "luma_std": 1.2502903356525998,
+  "sharpness_median": 1083.2898156650845,
+  "sharpness_lower_median": 934.0109766398546,
+  "sharpness_lower_p10": 613.0974909548232,
+  "camera_shift_px_abs_max": 7.08048538641107,
+  "camera_shift_px_abs_median": 0.9278723901100864,
+  "hand_detect_rate": 0.01,
+  "hand_detect_frames": 3
+}
